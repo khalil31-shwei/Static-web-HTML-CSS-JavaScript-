@@ -1,0 +1,167 @@
+/* === Base Page Setup === */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0d0d0d;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* === Page Title === */
+h1 {
+  margin-top: 40px;
+  margin-bottom: 25px;
+  font-size: 32px;
+  text-align: center;
+  color: #ffd700;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+}
+
+/* === Form Container === */
+#do {
+  background-color: #1a1a1a;
+  border-radius: 16px;
+  padding: 35px 40px;
+  width: 90%;
+  max-width: 800px;
+  box-shadow: 0 8px 25px rgba(255, 215, 0, 0.2);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+/* === Form Labels === */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #ffd700;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+
+/* === Input Fields === */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid #555;
+  border-radius: 8px;
+  background-color: #1f1f1f;
+  color: #fff;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+input:focus {
+  border-color: #ffd700;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+  outline: none;
+}
+
+/* === Add Button === */
+#add {
+  margin-top: 25px;
+  background-color: #ffd700;
+  color: #0d0d0d;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+#add:hover {
+  background-color: #e6c200;
+  transform: translateY(-2px);
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+/* === Table Styling === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  color: #fff;
+}
+
+th, td {
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}
+
+th {
+  background-color: #ffd700;
+  color: #0d0d0d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+  background-color: #1f1f1f;
+}
+
+tr:hover {
+  background-color: rgba(255, 215, 0, 0.1);
+  transition: background-color 0.3s;
+}
+
+/* === Buttons inside table === */
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  color: rgb(9, 9, 9);
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+
+
+button.delete:hover {
+  background-color: #8b0000;
+  box-shadow: 0 0 8px rgba(255, 50, 50, 0.4);
+}
+
+/* === Responsive Design === */
+@media (max-width: 700px) {
+  #do {
+    padding: 20px;
+  }
+
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  th {
+    display: none;
+  }
+
+  td {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding: 10px;
+  }
+
+  td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #ffd700;
+  }
+}
